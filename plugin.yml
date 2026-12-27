@@ -1,0 +1,9 @@
+name: Login
+version: 0.1.0
+main: it.login.LoginPlugin
+api-version: '26.1'
+commands:
+  register:
+    usage: /register <password> <password>
+  login:
+    usage: /login <password>
